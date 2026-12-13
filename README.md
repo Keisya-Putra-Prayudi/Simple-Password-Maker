@@ -26,6 +26,9 @@ Program pembuat kata sandi (*password generator*) sederhana berbasis teks (*Comm
 **Keisya Putra Prayudi**  
 🌐 Portofolio: [https://keiii-portofolio-v6.netlify.app/](https://keiii-portofolio-v6.netlify.app/)
 
+🌐 Instagram:
+https://www.instagram.com/12_keyyy?dmpr=cml0emozYXB6ZWRo
+
 
 ---
 
@@ -57,3 +60,6 @@ A simple text-based (*Command Line Interface*) password generator built using th
 ## Author
 **Keisya Putra Prayudi**  
 🌐 Portfolio: [https://keiii-portofolio-v6.netlify.app/](https://keiii-portofolio-v6.netlify.app/)
+
+🌐 Instagram:
+https://www.instagram.com/12_keyyy?dmpr=cml0emozYXB6ZWRo
